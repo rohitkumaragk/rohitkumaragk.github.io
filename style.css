@@ -99,8 +99,14 @@ button, input { font: inherit; }
 .project-top { display: flex; justify-content: space-between; align-items: center; gap: .6rem; }
 .project-index { color: var(--kick); font: 500 .68rem var(--mono); letter-spacing: .08em; }
 .status { padding: .28rem .5rem; border-radius: 999px; background: var(--bg-alt); color: var(--muted); font: 500 .64rem var(--mono); }
-.status-current { background: #e7f3ea; color: #27623d; }
-[data-theme="dark"] .status-current { background: #1a3020; color: #7ae0a0; }
+.status-completed {
+    background: #e8e4d4;
+    color: #6a5a20;
+}
+[data-theme="dark"] .status-completed {
+    background: #2a2416;
+    color: #d4c870;
+}
 .project-date { margin: 1rem 0 .3rem !important; color: var(--kick) !important; font: 500 .7rem var(--mono); }
 .project-card h3 { margin: .1rem 0 .6rem; color: var(--ink); font: 400 1.55rem/1.08 var(--serif); }
 .project-card p { margin: .4rem 0; color: var(--ink-2); font-size: .9rem; line-height: 1.65; }
